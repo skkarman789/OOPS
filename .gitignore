@@ -1,1 +1,21 @@
-.class
+# Ignore all compiled class files
+*.class
+
+# Ignore Log files
+*.log
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
+
+# Ignore build directories (Standard for Maven/Gradle)
+target/
+build/
+
+# Ignore IDE specific folders (IntelliJ, Eclipse, VS Code)
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+.vscode/
